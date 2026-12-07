@@ -28,12 +28,12 @@ quanttide-alliance/             量潮联盟：index.md + qtrecurit/ + qtcrowd/
 quanttide-founder/              创始人：index.md
 quanttide-institute/            量潮研究院：index.md
 quanttide-academy/              量潮实训基地：index.md
-quanttide-class/                量潮课堂：index.md + vibe-creating/（AI 创意班）+ production-internship/（生产实习班）
+quanttide-class/                量潮课堂：index.md + 各班级目录（vibe-coding/vibe-creating/vibe-writing/vibe-working/production-internship）
 README.md                       仓库入口（本文件）
 AGENTS.md                       目录与维护约定
 ```
 
-入口：[量潮科技](quanttide-tech/index.md)——[量潮数据](quanttide-tech/qtdata/index.md) · [量潮课堂](quanttide-tech/qtclass/index.md) · [量潮云](quanttide-tech/qtcloud/index.md)；[量潮联盟](quanttide-alliance/index.md) · [创始人](quanttide-founder/index.md) · [量潮研究院](quanttide-institute/index.md) · [量潮实训基地](quanttide-academy/index.md) · [量潮课堂](quanttide-class/index.md)——[AI 创意班](quanttide-class/vibe-creating/index.md) · [生产实习班](quanttide-class/production-internship/index.md)。
+入口：[量潮科技](quanttide-tech/index.md)——[量潮数据](quanttide-tech/qtdata/index.md) · [量潮课堂](quanttide-tech/qtclass/index.md) · [量潮云](quanttide-tech/qtcloud/index.md)；[量潮联盟](quanttide-alliance/index.md) · [创始人](quanttide-founder/index.md) · [量潮研究院](quanttide-institute/index.md) · [量潮实训基地](quanttide-academy/index.md) · [量潮课堂](quanttide-class/index.md)——[AI 创意班](quanttide-class/vibe-creating/index.md) · [AI 编程班](quanttide-class/vibe-coding/index.md) · [AI 写作班](quanttide-class/vibe-writing/index.md) · [AI 办公班](quanttide-class/vibe-working/index.md) · [生产实习班](quanttide-class/production-internship/index.md)。
 
 各文件职责：
 

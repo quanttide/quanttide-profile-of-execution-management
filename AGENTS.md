@@ -21,6 +21,9 @@ quanttide-institute/   # 量潮研究院（目标与关键结果）
 quanttide-academy/   # 量潮实训基地（目标与关键结果）
 quanttide-class/   # 量潮课堂
   vibe-creating/   # AI 创意班（目标与关键结果）
+  vibe-coding/   # AI 编程班（目标与关键结果）
+  vibe-writing/   # AI 写作班（目标与关键结果）
+  vibe-working/   # AI 办公班（目标与关键结果）
   production-internship/   # 生产实习班（目标与关键结果）
 README.md
 LICENSE
